@@ -1,3 +1,4 @@
 #Hello Demontrsting the use of git
 using the lab 302.1.2 guide
 #Keep going
+#notice step 6.6 to 6.9.1 is repetition of the above 6 to 6.5
